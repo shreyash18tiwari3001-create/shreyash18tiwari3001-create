@@ -111,13 +111,6 @@ Always learning. Always building. Always open to collaboration.
   <img height="180em" src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shreyash18tiwari3001-create&theme=midnight_purple" />
 </p>
 
-## <img src="https://img.icons8.com/fluency/48/trophy.png" width="30"/> GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=shreyash18tiwari3001-create&theme=tokyonight&no-frame=true&margin-w=15&margin-h=15&column=4"/>
-</p>
----
-
 ## 🏆 Certifications
 
 - C Essentials 1 — Cisco Networking Academy
